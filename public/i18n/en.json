@@ -25,7 +25,7 @@
   },
   "hero": {
     "imageAlt": "The home page, a library, discovery and a film page",
-    "line1": "Reach your library",
+    "line1": "Access your library",
     "on": "on ",
     "kw": "your {{name}}",
     "pickLabel": "Choose a screen",
@@ -376,7 +376,7 @@
     "tmdbLogoAlt": "TMDB logo"
   },
   "say": {
-    "lead": "Point to your folders.",
+    "lead": "Pick your folders.",
     "rest": "Fliks handles ",
     "kw": "the rest",
     "aside": "Start a film on your phone and finish it on the TV. You pick up right where you left off."
@@ -439,14 +439,14 @@
       },
       {
         "title": "Notification",
-        "text": "The file is filed in the library: a push notification lands on the phone."
+        "text": "The file lands in your library: a push notification reaches the phone."
       }
     ],
     "subs": [
       "Searching your indexers",
       "Version picked from your profiles",
       "Sent to your download client",
-      "Filed in the library"
+      "Added to the library"
     ],
     "play": "Request the film",
     "replay": "Replay",
