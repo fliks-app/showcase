@@ -1,0 +1,32 @@
+.foot {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px 64px;
+  margin-top: 130px;
+  padding-top: 32px;
+  padding-bottom: 56px;
+  border-top: 1px solid var(--line);
+}
+.foot div {
+  max-width: 440px;
+}
+.logo {
+  display: block;
+  height: 36px;
+  width: auto;
+}
+.foot p {
+  margin-top: 6px;
+}
+.foot nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-content: flex-start;
+  gap: 0 26px;
+}
+@media (max-width: 720px) {
+  .foot {
+    margin-top: 96px;
+  }
+}

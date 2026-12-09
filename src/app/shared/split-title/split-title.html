@@ -1,0 +1,1 @@
+@for (w of words(); track $index) { @if (w.i === undefined) {{{ w.text }}} @else {<span class="w" [class]="w.cls ?? ''" [class.on]="w.on" [style.--i]="w.i">{{ w.text }}</span>} }

@@ -7,6 +7,7 @@ import { SUPPORTED_LANGS, SupportedLang } from '../../core/translate-loader';
   selector: 'app-navbar',
   imports: [RouterLink, TranslatePipe],
   templateUrl: './navbar.html',
+  styleUrl: './navbar.css',
 })
 export class Navbar {
   protected readonly translate = inject(TranslateService);

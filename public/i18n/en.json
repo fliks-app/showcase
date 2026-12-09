@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Fliks: your personal video collection, on every screen",
+    "title": "Fliks: your library on every device",
     "description": "Fliks is a self-hosted media server and streaming app for your own video collection. Free, open source, AGPL-3.0."
   },
   "common": {
@@ -10,26 +10,47 @@
   },
   "nav": {
     "features": "Features",
-    "tour": "Tour",
     "platforms": "Platforms",
-    "getStarted": "Get started",
     "docs": "Docs",
     "github": "GitHub",
-    "download": "Download",
     "language": "Language",
-    "menu": "Menu",
     "langs": {
       "en": "English",
       "fr": "Français"
-    }
+    },
+    "label": "Main navigation",
+    "settings": "Settings",
+    "requests": "Requests",
+    "install": "Install Fliks"
   },
   "hero": {
-    "eyebrow": "Self-hosted media server",
-    "title": "Your personal video collection, on every screen in the house.",
-    "subtitle": "Point Fliks at the folders where your films and shows live. It handles the rest: covers, synopses, cast, seasons and episodes, laid out like the apps you already use. This library is entirely yours.",
-    "ctaPrimary": "Get started",
-    "ctaSecondary": "View on GitHub",
-    "imageAlt": "The home page, a library, discovery and a film page"
+    "imageAlt": "The home page, a library, discovery and a film page",
+    "line1": "Reach your library",
+    "on": "on ",
+    "kw": "your {{name}}",
+    "pickLabel": "Choose a screen",
+    "bar": "your-server:4848",
+    "alt": "Fliks home screen, {{name}}",
+    "install": "Install Fliks",
+    "github": "View on GitHub",
+    "devices": {
+      "tv": {
+        "label": "TV",
+        "name": "TV"
+      },
+      "phone": {
+        "label": "Phone",
+        "name": "phone"
+      },
+      "tablet": {
+        "label": "Tablet",
+        "name": "tablet"
+      },
+      "web": {
+        "label": "Web",
+        "name": "web browser"
+      }
+    }
   },
   "features": {
     "eyebrow": "The lineup",
@@ -154,72 +175,6 @@
     "metaTitle": "Fliks features: streaming, subtitles, live TV and more",
     "metaDescription": "Everything Fliks does: adaptive streaming, subtitles found and synced, live TV, playlists, offline downloads and a household of profiles."
   },
-  "tour": {
-    "eyebrow": "Sneak peek",
-    "title": "See it in action",
-    "subtitle": "A quick look at the interface, on the web client.",
-    "tabs": {
-      "home": "Home",
-      "library": "Library",
-      "detail": "Film page",
-      "player": "Player"
-    },
-    "alt": {
-      "home": "The Fliks home page with continue watching and recommendation rows",
-      "library": "A library grid of posters",
-      "detail": "A film detail page with synopsis, cast and crew",
-      "player": "The video player with subtitle and quality controls"
-    }
-  },
-  "plugins": {
-    "title": "Plugins"
-  },
-  "platforms": {
-    "eyebrow": "Every device",
-    "title": "Everywhere you watch",
-    "subtitle": "Start a film on your phone and finish it on the TV. Your place follows you.",
-    "viewAll": "See every platform",
-    "server": "Server",
-    "clients": "Clients",
-    "serverList": "Docker, a Windows tray app, a macOS menu-bar app, or from source.",
-    "clientList": "Web, iOS, Android, Android TV, Apple TV, Samsung TV, LG TV, desktop, Chromecast, Nintendo Switch."
-  },
-  "getStarted": {
-    "eyebrow": "Two-minute setup",
-    "title": "Get started in 2 minutes",
-    "subtitle": "All you need is a folder with your videos.",
-    "dockerTitle": "Docker, the recommended way",
-    "dockerStep1": "Download the compose file",
-    "dockerStep2": "Set your media path and passwords, then start it",
-    "otherWays": "Windows and macOS installers are on the releases page. Linux is on APT and the Snap Store.",
-    "linkQuickStart": "Quick start guide",
-    "linkDocker": "Docker install guide",
-    "linkPlugins": "Managing plugins",
-    "linkReleases": "Latest release"
-  },
-  "why": {
-    "eyebrow": "Home-grown",
-    "title": "Why self-hosted",
-    "subtitle": "The library is yours, and so is the machine it runs on.",
-    "items": [
-      {
-        "title": "Your data stays home",
-        "text": "No account to create, no subscription, nothing leaves the house."
-      },
-      {
-        "title": "Free and open source",
-        "text": "AGPL-3.0-or-later. Read the code, change it, run a modified version."
-      },
-      {
-        "title": "No catalog to lose",
-        "text": "Your files, your metadata, your history. Nothing disappears because a license expired."
-      },
-      {
-        "title": "Runs on what you have",
-        "text": "A NAS, a spare machine, a home server. Hardware transcoding when the machine offers it."
-      }
-    ]
-  },
   "community": {
     "eyebrow": "Open source",
     "title": "Open source, built in the open",
@@ -232,11 +187,9 @@
     "credits": "Data sources"
   },
   "footer": {
-    "tagline": "Your personal video collection, on every screen in the house.",
-    "product": "Product",
-    "resources": "Resources",
-    "project": "Project",
-    "rights": "Fliks is free and open source software, licensed AGPL-3.0-or-later."
+    "rights": "Fliks is free and open source software, licensed AGPL-3.0-or-later.",
+    "label": "Project links",
+    "tagline": "Your personal video collection, on every screen in the house."
   },
   "download": {
     "metaTitle": "Download Fliks: server and apps",
@@ -421,5 +374,184 @@
     },
     "disclaimer": "All names and logos are trademarks of their owners. Fliks is not affiliated with or endorsed by them.",
     "tmdbLogoAlt": "TMDB logo"
+  },
+  "say": {
+    "lead": "Point to your folders.",
+    "rest": "Fliks handles ",
+    "kw": "the rest",
+    "aside": "Start a film on your phone and finish it on the TV. You pick up right where you left off."
+  },
+  "settings": {
+    "titleA": "Make it ",
+    "titleKw": "your own",
+    "panel": "Settings",
+    "groupLabel": "Demo settings",
+    "caption": "Demo scene: a TV, a phone and the server react to the settings.",
+    "tvAlt": "The Fliks player on a TV, Big Buck Bunny playing",
+    "phoneAlt": "The Big Buck Bunny page on iPhone",
+    "subtitle": "You never had to look for these subtitles.",
+    "remoteTarget": "Living room TV",
+    "server": "Server",
+    "hwOn": "Intel QSV detected at startup",
+    "hwOff": "encoding on the CPU",
+    "items": {
+      "spoil": {
+        "title": "Spoiler protection",
+        "hint": "Synopsis and thumbnail blurred until you have watched.",
+        "text": "Blurs the synopsis and thumbnail of anything you have not watched yet, and hides episode titles that give too much away."
+      },
+      "subs": {
+        "title": "Subtitles found for you",
+        "hint": "Searched and picked to match your file.",
+        "text": "A video with no subtitles? Fliks searches the usual sites and picks the ones that match your file."
+      },
+      "remote": {
+        "title": "Remote control",
+        "hint": "Your phone drives another screen.",
+        "text": "Start playback on another device from your phone, then control pause, seeking, subtitles and quality from the couch."
+      },
+      "hw": {
+        "title": "Hardware transcoding",
+        "hint": "Detected at startup.",
+        "text": "Intel QSV, VAAPI, NVIDIA NVENC, AMD AMF and Apple VideoToolbox, detected at startup."
+      }
+    }
+  },
+  "requests": {
+    "verbs": {
+      "request": "Request",
+      "approve": "approve",
+      "download": "download"
+    },
+    "sub": "A household member asks for a film. Follow it all the way to the notification.",
+    "steps": [
+      {
+        "title": "Request",
+        "text": "A household member asks for Caminandes: Llamigos. The request waits for an administrator to approve it."
+      },
+      {
+        "title": "Approval",
+        "text": "Your rules approve the requests of the people you trust."
+      },
+      {
+        "title": "Search and download",
+        "text": "The Torrent manager plugin searches your Torznab indexers (Jackett and Prowlarr compatible), picks the version that fits your quality and language profiles, then sends it to your download client."
+      },
+      {
+        "title": "Notification",
+        "text": "The file is filed in the library: a push notification lands on the phone."
+      }
+    ],
+    "subs": [
+      "Searching your indexers",
+      "Version picked from your profiles",
+      "Sent to your download client",
+      "Filed in the library"
+    ],
+    "play": "Request the film",
+    "replay": "Replay",
+    "guide": "Downloads guide",
+    "liveStep": "Step {{n}} of {{total}}: {{title}}",
+    "liveBanner": "Notification: {{title}}. {{text}}",
+    "noteBold": "Torrent manager is an optional plugin from the catalog:",
+    "note": "without it, Fliks downloads nothing. It needs a Torznab aggregator and your download client.",
+    "videoLabel": "The Caminandes: Llamigos film page on iPhone: the request is approved, Fliks searches for and downloads the film with its progress bar, then it is imported and the \"Play\" button appears.",
+    "banner": {
+      "title": "Available",
+      "now": "now",
+      "text": "“Caminandes: Llamigos” is available."
+    }
+  },
+  "more": {
+    "title": "Also included in Fliks",
+    "link": "Read the feature guides",
+    "items": [
+      {
+        "title": "Live TV you can pause",
+        "text": "Add your IPTV playlist: a program guide next to your library, with pause and rewind on live channels."
+      },
+      {
+        "title": "AI-translated subtitles",
+        "text": "Nothing in your language? Translate a track with Gemini, an OpenAI-compatible model or LibreTranslate."
+      },
+      {
+        "title": "HDR on every screen",
+        "text": "HDR10, HLG and Dolby Vision are converted to SDR when the screen cannot show them: the picture is never washed out."
+      },
+      {
+        "title": "A cleanup with a countdown",
+        "text": "Your rules flag forgotten titles. They wait in a \"leaving soon\" list, with reminders before anything is deleted."
+      },
+      {
+        "title": "Why is it stuttering?",
+        "text": "Fliks tells you whether the network, the device or the server is to blame, with a timeline of every interruption."
+      },
+      {
+        "title": "A library optimized in the background",
+        "text": "Fliks re-encodes or remuxes your files to a profile: they play without transcoding and take less space. The originals stay restorable."
+      },
+      {
+        "title": "Karaoke on your music",
+        "text": "Fliks separates the voice from the music and syncs the lyrics word by word on your albums."
+      },
+      {
+        "title": "Plugins",
+        "text": "Import community plugins to extend what Fliks can do."
+      }
+    ]
+  },
+  "install": {
+    "titleA": "Ready in ",
+    "titleKw": "two minutes",
+    "sub": "All you need is a folder with your videos.",
+    "tablist": "Installation method",
+    "copyFailed": "Copy failed",
+    "guide": "Installation guide",
+    "download": "Download the latest version",
+    "items": {
+      "docker": {
+        "label": "Docker",
+        "title": "Docker, the recommended way",
+        "text": "Download the example Compose file, set the database passwords and your media folder, then start it and open http://<host>:4848.",
+        "meta": "linux/amd64, linux/arm64 · Intel QSV, VAAPI, NVIDIA NVENC",
+        "n1": "your passwords and your media path go in this file",
+        "n2": "all set: http://<host>:4848"
+      },
+      "windows": {
+        "label": "Windows",
+        "title": "Windows, in the notification area",
+        "text": "A notification-area app that bundles PostgreSQL, FFmpeg and the server: nothing else to install, no administrator prompt.",
+        "meta": "Windows 10 or 11, x64 · Intel QSV, AMD AMF, NVIDIA NVENC, detected automatically",
+        "n1": "no command to type",
+        "n2": "download Fliks-Server-<version>-Setup.exe and run it",
+        "n3": "Fliks waits for you in the notification area"
+      },
+      "macos": {
+        "label": "macOS",
+        "title": "macOS, in the menu bar",
+        "text": "A menu bar app that bundles everything it needs. Signed and notarized, it updates itself.",
+        "meta": "macOS 13 or newer, Apple Silicon · VideoToolbox",
+        "n1": "no command either",
+        "n2": "download the .dmg, drag Fliks Server into Applications",
+        "n3": "Fliks opens on http://localhost:4848"
+      },
+      "truenas": {
+        "label": "TrueNAS",
+        "title": "TrueNAS, from the catalog",
+        "text": "In Apps > Discover Apps, search for Fliks and install it, then add your media in Additional Storage.",
+        "meta": "TrueNAS SCALE · web interface on port 30485",
+        "n1": "Apps > Discover Apps",
+        "n2": "search for Fliks, install it",
+        "n3": "add your media in Additional Storage",
+        "n4": "web interface on port 30485"
+      },
+      "sources": {
+        "label": "Source",
+        "title": "From source",
+        "text": "Build the Rust server and the web client yourself. PostgreSQL and FFmpeg are up to you.",
+        "meta": "Any platform Rust targets · depending on what your FFmpeg offers",
+        "n1": "the web client and the rest are in the guide"
+      }
+    }
   }
 }

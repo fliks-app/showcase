@@ -1,0 +1,43 @@
+<section id="demandes" class="wrap sec">
+  <div class="head rv" appReveal>
+    <h2 class="display display-2" [class.lit]="step() > 0" [appSplitTitle]="title()"></h2>
+    <p class="lede">{{ 'requests.sub' | translate }}</p>
+  </div>
+  <div class="cols">
+    <div class="req-col rv" appReveal>
+      <ol class="flow">
+        @for (i of steps; track i) {
+          <li [class.done]="i + 1 < step()" [class.now]="i + 1 === step()" [attr.aria-current]="i + 1 === step() ? 'step' : null">
+            <strong>{{ 'requests.steps.' + i + '.title' | translate }}</strong>
+            <span>{{ 'requests.steps.' + i + '.text' | translate }}</span>
+            @if (i === 2) {
+              <span class="prog" aria-hidden="true"><i [style.--p]="progress()"></i></span>
+              <span class="prog-l" aria-hidden="true">{{ step() < 3 ? '' : ('requests.subs.' + subIndex() | translate) }}</span>
+            }
+          </li>
+        }
+      </ol>
+      <div class="acts">
+        <button type="button" class="btn-light" (click)="play()">{{ (step() ? 'requests.replay' : 'requests.play') | translate }}</button>
+        <a href="https://docs.fliks.media/built-in-plugins/torrent-manager" class="lk">{{ 'requests.guide' | translate }}</a>
+      </div>
+      <p class="vh" aria-live="polite">{{ live() }}</p>
+      <p class="muted note"><strong>{{ 'requests.noteBold' | translate }}</strong> {{ 'requests.note' | translate }}</p>
+    </div>
+    <div class="req-side rv" appReveal>
+      <div class="ph2">
+        <div class="ph2-s">
+          <video #vid muted [muted]="true" playsinline preload="auto" poster="img/home/iphone_req-poster.webp" [attr.aria-label]="'requests.videoLabel' | translate" (play)="tick()" (ended)="sync()">
+            <source src="img/home/iphone_req.mp4" type="video/mp4" />
+            <source src="img/home/iphone_req.webm" type="video/webm" />
+          </video>
+          <div #ban class="ban" [class.on]="bannerOn()" aria-hidden="true">
+            <img class="ban-ic" src="img/fliks-icon.svg" alt="" />
+            <span class="ban-t"><span class="ban-r"><strong>{{ 'requests.banner.title' | translate }}</strong>{{ 'requests.banner.now' | translate }}</span><span>{{ 'requests.banner.text' | translate }}</span></span>
+            <img class="ban-th" src="img/home/iphone_req-thumb.webp" alt="" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,26 @@
+<div class="dev" [class]="swapClass()" [class.has-kit]="!!device().kit">
+  <div class="frame">
+    <div class="bar" aria-hidden="true"><i></i><span>{{ 'hero.bar' | translate }}</span></div>
+    <div class="screen">
+      @for (d of devices; track d.key; let i = $index) {
+        <img [src]="src(d)" [class.on]="i === index()" [alt]="i === index() && !d.kit ? ('hero.alt' | translate: { name: 'hero.devices.' + d.key + '.name' | translate }) : ''" />
+      }
+    </div>
+  </div>
+  <div class="neck" aria-hidden="true"></div>
+  <div class="base" aria-hidden="true"></div>
+  @for (d of devices; track d.key; let i = $index) {
+    @if (d.kit; as kit) {
+      <div class="kit" [class.on]="i === index()" [style.--kr]="kit[1] + ' / ' + kit[2]" [appFit]="kit[1]">
+        <div class="device" [class]="'device-' + kit[0]">
+          <div class="device-frame">
+            <img class="device-screen" [src]="src(d)" [alt]="i === index() ? ('hero.alt' | translate: { name: 'hero.devices.' + d.key + '.name' | translate }) : ''" />
+          </div>
+          @for (p of kitParts; track p) {
+            <div [class]="'device-' + p"></div>
+          }
+        </div>
+      </div>
+    }
+  }
+</div>

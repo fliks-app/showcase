@@ -1,20 +1,13 @@
 import { Component } from '@angular/core';
-import { RouterLink } from '@angular/router';
 import { TranslatePipe } from '@ngx-translate/core';
-import {
-  LucideCaptions,
-  LucideCloudDownload,
-  LucideDynamicIcon,
-  LucideEyeOff,
-  LucideLanguages,
-  LucideMonitorSmartphone,
-  LucideUsers,
-} from '@lucide/angular';
-import { DOCKER_DOWNLOAD_LINES, DOCKER_UP } from '../../core/docker';
-import { CodeBlock } from '../../shared/code-block/code-block';
-import { ScreenshotTour, TourItem } from '../../shared/screenshot-tour/screenshot-tour';
 import { setPageTitle } from '../../core/page-title';
 import { setSeo } from '../../core/seo';
+
+import { Reveal } from '../../shared/reveal/reveal';
+import { Hero } from './hero/hero';
+import { InstallTerminal } from './install-terminal/install-terminal';
+import { RequestFlow } from './request-flow/request-flow';
+import { SettingsScene } from './settings-scene/settings-scene';
 
 // Client OSes derived from the fliks README platform table (excludes device-only entries like Chromecast).
 const OPERATING_SYSTEMS = [
@@ -31,8 +24,9 @@ const OPERATING_SYSTEMS = [
 
 @Component({
   selector: 'app-home',
-  imports: [RouterLink, TranslatePipe, ScreenshotTour, CodeBlock, LucideDynamicIcon],
+  imports: [TranslatePipe, Reveal, Hero, SettingsScene, RequestFlow, InstallTerminal],
   templateUrl: './home.html',
+  styleUrl: './home.css',
 })
 export class Home {
   constructor() {
@@ -57,34 +51,5 @@ export class Home {
     });
   }
 
-  protected readonly highlights = [
-    { group: 'watching', index: 1, icon: LucideLanguages },
-    { group: 'watching', index: 2, icon: LucideCaptions },
-    { group: 'sharing', index: 0, icon: LucideMonitorSmartphone },
-    { group: 'browsing', index: 0, icon: LucideEyeOff },
-    { group: 'sharing', index: 4, icon: LucideCloudDownload },
-    { group: 'sharing', index: 5, icon: LucideUsers },
-  ];
-
-  protected readonly tourItems: TourItem[] = [
-    { image: 'img/screenshots/home.webp', labelKey: 'tour.tabs.home', altKey: 'tour.alt.home' },
-    {
-      image: 'img/screenshots/library.webp',
-      labelKey: 'tour.tabs.library',
-      altKey: 'tour.alt.library',
-    },
-    {
-      image: 'img/screenshots/detail.webp',
-      labelKey: 'tour.tabs.detail',
-      altKey: 'tour.alt.detail',
-    },
-    {
-      image: 'img/screenshots/player.webp',
-      labelKey: 'tour.tabs.player',
-      altKey: 'tour.alt.player',
-    },
-  ];
-
-  protected readonly dockerDownloadLines = DOCKER_DOWNLOAD_LINES;
-  protected readonly dockerUp = DOCKER_UP;
+  protected readonly more = Array.from({ length: 8 }, (_, i) => i);
 }
