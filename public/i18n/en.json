@@ -468,7 +468,7 @@
     "items": [
       {
         "title": "Push notifications",
-        "text": "New episodes, requests, watch parties: Fliks lets you know on iPhone, Android, your browser and your computer."
+        "text": "Get push notifications on your phones and tablets through the Fliks relay."
       },
       {
         "title": "AI-translated subtitles",
@@ -498,7 +498,8 @@
         "title": "Plugins",
         "text": "Import community plugins to extend what Fliks can do."
       }
-    ]
+    ],
+    "learnMore": "Learn more"
   },
   "install": {
     "titleA": "Ready in ",

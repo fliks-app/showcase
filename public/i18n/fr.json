@@ -468,7 +468,7 @@
     "items": [
       {
         "title": "Notifications push",
-        "text": "Nouveaux épisodes, demandes, soirées de visionnage : Fliks vous prévient sur iPhone, Android, navigateur et ordinateur."
+        "text": "Recevez des notifications push sur vos appareils mobiles, grâce au relais Fliks."
       },
       {
         "title": "Sous-titres traduits par l’IA",
@@ -498,7 +498,8 @@
         "title": "Plugins",
         "text": "Importez des plugins de la communauté pour étendre les fonctionnalités de Fliks."
       }
-    ]
+    ],
+    "learnMore": "Plus d'informations"
   },
   "install": {
     "titleA": "Prêt en ",

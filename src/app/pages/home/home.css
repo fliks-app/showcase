@@ -44,6 +44,14 @@
   display: block;
   font-size: 18px;
 }
+.more-doc {
+  color: var(--ink);
+  text-decoration: underline #4a515d;
+  text-underline-offset: 4px;
+}
+.more-doc:hover {
+  color: var(--soft);
+}
 .more .lk {
   margin-top: 16px;
 }

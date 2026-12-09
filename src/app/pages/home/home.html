@@ -11,10 +11,11 @@
 <section class="wrap sec more">
   <h2 class="rv" appReveal>{{ 'more.title' | translate }}</h2>
   <ul class="stag">
-    @for (i of more; track i) {
+    @for (m of more; track m.i) {
       <li class="rv" appReveal>
-        <strong>{{ 'more.items.' + i + '.title' | translate }}</strong>
-        <span class="muted">{{ 'more.items.' + i + '.text' | translate }}</span>
+        <strong>{{ 'more.items.' + m.i + '.title' | translate }}</strong>
+        <span class="muted">{{ 'more.items.' + m.i + '.text' | translate }}
+          @if (m.doc) {<a class="more-doc" [href]="m.doc">{{ 'more.learnMore' | translate }}</a>}</span>
       </li>
     }
   </ul>
