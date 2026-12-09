@@ -435,7 +435,7 @@
       },
       {
         "title": "Search and download",
-        "text": "The Torrent manager plugin searches your Torznab indexers (Jackett and Prowlarr compatible), picks the version that fits your quality and language profiles, then sends it to your download client."
+        "text": "The Torrent manager plugin finds the right version for your quality and language profiles, then sends it to your download client."
       },
       {
         "title": "Notification",
