@@ -499,7 +499,8 @@
         "text": "Import community plugins to extend what Fliks can do."
       }
     ],
-    "learnMore": "Learn more"
+    "learnMore": "Learn more",
+    "apps": "Discover the apps"
   },
   "install": {
     "titleA": "Ready in ",
