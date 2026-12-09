@@ -152,7 +152,7 @@
             "text": "Who is watching what, at which quality, on which hardware path, and why a transcode was needed."
           },
           {
-            "title": "Why is it stuttering?",
+            "title": "Playback statistics",
             "text": "Every app reports how each playback went. Fliks tells you whether the network, the device or the server was to blame, with a timeline of every freeze."
           },
           {
@@ -483,7 +483,7 @@
         "text": "Your rules flag forgotten titles. They wait in a \"leaving soon\" list, with reminders before anything is deleted."
       },
       {
-        "title": "Why is it stuttering?",
+        "title": "Playback statistics",
         "text": "Fliks tells you whether the network, the device or the server is to blame, with a timeline of every interruption."
       },
       {
