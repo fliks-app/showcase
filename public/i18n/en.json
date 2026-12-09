@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Fliks: your library on every device",
-    "description": "Fliks is a self-hosted media server and streaming app for your own video collection. Free, open source, AGPL-3.0."
+    "title": "Fliks: access your libraries on all your devices",
+    "description": "Fliks is a free, open-source, self-hosted media server for your films, shows, music, books and comics. Native apps for mobile, desktop, TV and the web."
   },
   "common": {
     "skipToContent": "Skip to content",
