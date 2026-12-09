@@ -61,7 +61,7 @@
         "title": "Watching",
         "items": [
           {
-            "title": "Subtitles found for you",
+            "title": "Subtitles downloaded automatically",
             "text": "A video with none? Fliks searches the usual subtitle sites and picks the one that matches your copy."
           },
           {
@@ -152,7 +152,7 @@
             "text": "Who is watching what, at which quality, on which hardware path, and why a transcode was needed."
           },
           {
-            "title": "Why is it stuttering?",
+            "title": "Playback statistics",
             "text": "Every app reports how each playback went. Fliks tells you whether the network, the device or the server was to blame, with a timeline of every freeze."
           },
           {
@@ -160,7 +160,7 @@
             "text": "Household members ask for titles; rules you set approve the ones you trust."
           },
           {
-            "title": "Cleanup with a countdown",
+            "title": "Automatic cleanup",
             "text": "Rules flag stale titles by age, play history or play count. They wait in a leaving-soon list, with reminders before anything is removed."
           },
           {
@@ -401,8 +401,8 @@
         "text": "Blurs the synopsis and thumbnail of anything you have not watched yet, and hides episode titles that give too much away."
       },
       "subs": {
-        "title": "Subtitles found for you",
-        "hint": "Searched and picked to match your file.",
+        "title": "Subtitles downloaded automatically",
+        "hint": "Picked and downloaded the way you want.",
         "text": "A video with no subtitles? Fliks searches the usual sites and picks the ones that match your file."
       },
       "remote": {
@@ -435,7 +435,7 @@
       },
       {
         "title": "Search and download",
-        "text": "The Torrent manager plugin searches your Torznab indexers (Jackett and Prowlarr compatible), picks the version that fits your quality and language profiles, then sends it to your download client."
+        "text": "The Torrent manager plugin finds the right version for your quality and language profiles, then sends it to your download client."
       },
       {
         "title": "Notification",
@@ -479,15 +479,15 @@
         "text": "HDR10, HLG and Dolby Vision are converted to SDR when the screen cannot show them: the picture is never washed out."
       },
       {
-        "title": "A cleanup with a countdown",
+        "title": "Automatic cleanup",
         "text": "Your rules flag forgotten titles. They wait in a \"leaving soon\" list, with reminders before anything is deleted."
       },
       {
-        "title": "Why is it stuttering?",
+        "title": "Playback statistics",
         "text": "Fliks tells you whether the network, the device or the server is to blame, with a timeline of every interruption."
       },
       {
-        "title": "A library optimized in the background",
+        "title": "Background optimization",
         "text": "Fliks re-encodes or remuxes your files to a profile: they play without transcoding and take less space. The originals stay restorable."
       },
       {
@@ -499,7 +499,8 @@
         "text": "Import community plugins to extend what Fliks can do."
       }
     ],
-    "learnMore": "Learn more"
+    "learnMore": "Learn more",
+    "apps": "Discover the apps"
   },
   "install": {
     "titleA": "Ready in ",

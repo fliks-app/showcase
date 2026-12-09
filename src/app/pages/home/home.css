@@ -52,6 +52,10 @@
 .more-doc:hover {
   color: var(--soft);
 }
-.more .lk {
-  margin-top: 16px;
+.more-acts {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 28px;
+  margin-top: 28px;
 }
