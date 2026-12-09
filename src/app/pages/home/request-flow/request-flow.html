@@ -18,7 +18,12 @@
         }
       </ol>
       <div class="acts">
-        <button type="button" class="btn-light" (click)="play()">{{ (step() ? 'requests.replay' : 'requests.play') | translate }}</button>
+        <button type="button" class="btn-light" (click)="play()">
+          @if (step()) {
+            <svg lucideRotateCcw class="size-4" aria-hidden="true"></svg>
+          }
+          {{ (step() ? 'requests.replay' : 'requests.play') | translate }}
+        </button>
         <a href="https://docs.fliks.media/built-in-plugins/torrent-manager" class="lk">{{ 'requests.guide' | translate }}</a>
       </div>
       <p class="vh" aria-live="polite">{{ live() }}</p>

@@ -1,5 +1,6 @@
-import { Component, ElementRef, computed, effect, inject, signal, untracked, viewChild } from '@angular/core';
+import { afterNextRender, Component, computed, DestroyRef, effect, ElementRef, inject, signal, untracked, viewChild } from '@angular/core';
 import { TranslatePipe, TranslateService } from '@ngx-translate/core';
+import { LucideRotateCcw } from '@lucide/angular';
 import { prefersReducedMotion } from '../../../core/motion';
 import { Reveal } from '../../../shared/reveal/reveal';
 import { SplitTitle, TitleKey } from '../../../shared/split-title/split-title';
@@ -7,7 +8,7 @@ import { cueAt, STEP_COUNT, STILLS, SUB_COUNT } from './cues';
 
 @Component({
   selector: 'app-request-flow',
-  imports: [TranslatePipe, Reveal, SplitTitle],
+  imports: [TranslatePipe, Reveal, SplitTitle, LucideRotateCcw],
   templateUrl: './request-flow.html',
   styleUrl: './request-flow.css',
 })
@@ -16,6 +17,21 @@ export class RequestFlow {
   private readonly video = viewChild.required<ElementRef<HTMLVideoElement>>('vid');
   private readonly banner = viewChild.required<ElementRef<HTMLElement>>('ban');
   private stillIndex = 0;
+
+  constructor() {
+    const destroyRef = inject(DestroyRef);
+    // Plays once, the first time the phone is half on screen; Replay restarts it.
+    afterNextRender(() => {
+      if (prefersReducedMotion()) return;
+      const io = new IntersectionObserver(([e]) => {
+        if (!e.isIntersecting) return;
+        io.disconnect();
+        this.play();
+      }, { threshold: 0.5 });
+      io.observe(this.video().nativeElement);
+      destroyRef.onDestroy(() => io.disconnect());
+    });
+  }
 
   protected readonly steps = Array.from({ length: STEP_COUNT }, (_, i) => i);
   protected readonly videoBase = computed(() => `img/home/${this.translate.currentLang()}/iphone_req`);
