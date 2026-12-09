@@ -61,7 +61,7 @@
         "title": "Regarder",
         "items": [
           {
-            "title": "Des sous-titres trouvés pour vous",
+            "title": "Sous-titres téléchargés automatiquement",
             "text": "Une vidéo sans sous-titres ? Fliks cherche sur les sites habituels et choisit ceux qui correspondent à votre fichier."
           },
           {
@@ -401,7 +401,7 @@
         "text": "Floute le résumé et la miniature de ce que vous n’avez pas encore vu, et masque les titres d’épisodes qui en disent trop."
       },
       "subs": {
-        "title": "Sous-titres trouvés pour vous",
+        "title": "Sous-titres téléchargés automatiquement",
         "hint": "Cherchés et choisis d’après votre fichier.",
         "text": "Une vidéo sans sous-titres ? Fliks cherche sur les sites habituels et choisit ceux qui correspondent à votre fichier."
       },
