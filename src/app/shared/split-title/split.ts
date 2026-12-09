@@ -10,6 +10,8 @@ export interface TitleWord {
   i?: number;
   cls?: string;
   on?: boolean;
+  /** Punctuation glued to the word, so a line never starts with it. */
+  tail?: string;
 }
 
 /** Plain parts split into one word each; a part with a class stays a single word. */
@@ -22,7 +24,9 @@ export function splitParts(parts: TitlePart[]): TitleWord[] {
       continue;
     }
     for (const t of p.text.split(/(\s+)/).filter(Boolean)) {
-      out.push(/^\s+$/.test(t) ? { text: t } : { text: t, i: i++ });
+      const last = out.at(-1);
+      if (/^[,.;:!?…]+$/.test(t) && last?.i !== undefined) last.tail = (last.tail ?? '') + t;
+      else out.push(/^\s+$/.test(t) ? { text: t } : { text: t, i: i++ });
     }
   }
   return out;

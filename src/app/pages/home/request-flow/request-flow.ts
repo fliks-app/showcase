@@ -55,7 +55,6 @@ export class RequestFlow {
       { key: 'requests.verbs.approve', cls: 'vb', on: lit(1) },
       { text: ', ' },
       { key: 'requests.verbs.download', cls: 'vb', on: lit(2) },
-      { text: '.' },
     ];
   });
   protected readonly live = computed(() => {

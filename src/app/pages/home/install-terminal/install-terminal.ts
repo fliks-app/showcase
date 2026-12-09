@@ -20,7 +20,7 @@ export class InstallTerminal {
   private copyTimer: ReturnType<typeof setTimeout> | undefined;
 
   protected readonly installs = INSTALLS;
-  protected readonly title: TitleKey[] = [{ key: 'install.titleA' }, { key: 'install.titleKw', cls: 'kw' }, { text: '.' }];
+  protected readonly title: TitleKey[] = [{ key: 'install.titleA' }, { key: 'install.titleKw', cls: 'kw' }];
   protected readonly tab = signal(0);
   protected readonly typed = signal(Infinity);
   protected readonly copied = signal<boolean | null>(null);
