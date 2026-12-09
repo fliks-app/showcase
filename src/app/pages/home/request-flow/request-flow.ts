@@ -1,4 +1,4 @@
-import { Component, ElementRef, computed, inject, signal, viewChild } from '@angular/core';
+import { Component, ElementRef, computed, effect, inject, signal, untracked, viewChild } from '@angular/core';
 import { TranslatePipe, TranslateService } from '@ngx-translate/core';
 import { prefersReducedMotion } from '../../../core/motion';
 import { Reveal } from '../../../shared/reveal/reveal';
@@ -18,6 +18,12 @@ export class RequestFlow {
   private stillIndex = 0;
 
   protected readonly steps = Array.from({ length: STEP_COUNT }, (_, i) => i);
+  protected readonly videoBase = computed(() => `img/home/${this.translate.currentLang()}/iphone_req`);
+  // the swapped video starts over, so the steps do too
+  private readonly resetOnLang = effect(() => {
+    this.videoBase();
+    untracked(() => { this.step.set(0); this.sub.set(0); });
+  });
   protected readonly step = signal(0);
   protected readonly sub = signal(0);
   protected readonly bannerOn = computed(() => this.step() > STEP_COUNT - 1);
