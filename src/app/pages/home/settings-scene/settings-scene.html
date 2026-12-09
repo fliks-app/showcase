@@ -1,0 +1,57 @@
+<section id="reglages" class="wrap sec">
+  <div class="head rv" appReveal>
+    <h2 class="display display-2" [appSplitTitle]="title"></h2>
+  </div>
+  <div class="cols">
+    <div class="set-col rv" appReveal>
+      <div class="panel" role="group" [attr.aria-label]="'settings.groupLabel' | translate">
+        <p class="panel-h"><span>{{ 'settings.panel' | translate }}</span></p>
+        @for (k of keys; track k; let i = $index) {
+          <label class="sw row">
+            <span class="sw-t">
+              <strong [id]="'set-t' + i">{{ 'settings.items.' + k + '.title' | translate }}</strong>
+              <span [id]="'set-h' + i">{{ 'settings.items.' + k + '.hint' | translate }}</span>
+            </span>
+            <input type="checkbox" role="switch" [checked]="on()[k]" (change)="toggle(k)" [attr.aria-labelledby]="'set-t' + i" [attr.aria-describedby]="'set-h' + i" />
+            <span class="tr"><span class="kn"></span></span>
+          </label>
+        }
+      </div>
+      <p class="muted say" aria-live="polite"><strong>{{ 'settings.items.' + last() + '.title' | translate }}.</strong> {{ 'settings.items.' + last() + '.text' | translate }}</p>
+    </div>
+
+    <figure class="scene-fig rv" appReveal [class.spoil]="on().spoil" [class.subs]="on().subs" [class.remote]="on().remote" [class.hw]="on().hw">
+      <figcaption class="vh">{{ 'settings.caption' | translate }}</figcaption>
+      <div class="scene">
+        <div class="tv">
+          <div class="tv-f">
+            <div class="tv-s">
+              <img [src]="img('tv_05-player')" [alt]="'settings.tvAlt' | translate" loading="lazy" />
+              <p class="ov sub-l" aria-hidden="true">{{ 'settings.subtitle' | translate }}</p>
+            </div>
+          </div>
+          <div class="tv-n"></div>
+          <div class="tv-b"></div>
+        </div>
+        <div class="ph">
+          <div class="ph-s">
+            <img [src]="img('iphone_04-movie-detail')" [alt]="'settings.phoneAlt' | translate" loading="lazy" />
+            <i class="ov sp2" aria-hidden="true"></i>
+            <span class="ov rem-ph" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2 8V6a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-6" /><path d="M2 12a9 9 0 0 1 8 8" /><path d="M2 16a5 5 0 0 1 4 4" /><path d="M2 20h.01" /></svg>{{ 'settings.remoteTarget' | translate }}</span>
+          </div>
+        </div>
+      </div>
+      <div class="srv">
+        <span class="rack" aria-hidden="true"><i class="led"></i></span>
+        <div>
+          <p class="srv-l">{{ 'settings.server' | translate }} · <span class="hw-on">{{ 'settings.hwOn' | translate }}</span><span class="hw-off">{{ 'settings.hwOff' | translate }}</span></p>
+          <div class="chips">
+            @for (c of chips; track c; let i = $index) {
+              <span class="chip" [style.--i]="i">{{ c }}</span>
+            }
+          </div>
+        </div>
+      </div>
+    </figure>
+  </div>
+</section>

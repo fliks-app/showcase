@@ -1,0 +1,37 @@
+<section id="installer" class="wrap sec">
+  <div class="rv" appReveal>
+    <h2 class="display display-2" [appSplitTitle]="title"></h2>
+    <p class="lede sub">{{ 'install.sub' | translate }}</p>
+  </div>
+  <div class="inst cols">
+    <div #term class="term rv" appReveal>
+      <div class="tablist" role="tablist" [attr.aria-label]="'install.tablist' | translate" (keydown)="onKeys($event)">
+        @for (t of installs; track t.id; let i = $index) {
+          <button #tabBtn type="button" role="tab" class="pick" [id]="'inst-tab' + i" aria-controls="inst-panel inst-info" [attr.aria-selected]="i === tab()" [tabIndex]="i === tab() ? 0 : -1" (click)="pick(i)">{{ 'install.items.' + t.id + '.label' | translate }}</button>
+        }
+      </div>
+      <div class="term-b" role="tabpanel" id="inst-panel" tabindex="0" [attr.aria-labelledby]="'inst-tab' + tab()">
+        @for (e of entries(); track $index; let i = $index) {
+          <div class="ln" [class.cmd]="e.cmd" [class.here]="lines()[i].here" [class.wait]="lines()[i].wait">
+            <span class="pr" aria-hidden="true">{{ e.prefix }}</span>
+            <span><span>{{ lines()[i].done }}</span><i class="cur"></i><span class="rest">{{ lines()[i].rest }}</span></span>
+          </div>
+        }
+        @if (commands().length) {
+          <button type="button" class="copy" aria-live="polite" (click)="copy()">{{ (copied() === null ? 'common.copy' : copied() ? 'common.copied' : 'install.copyFailed') | translate }}</button>
+        }
+      </div>
+    </div>
+    <div class="inst-info rv" id="inst-info" appReveal>
+      <h3>{{ 'install.items.' + current().id + '.title' | translate }}</h3>
+      <p class="muted">{{ 'install.items.' + current().id + '.text' | translate }}</p>
+      <p class="meta">{{ 'install.items.' + current().id + '.meta' | translate }}</p>
+      <div class="links">
+        <a class="lk" [href]="'https://docs.fliks.media/install/' + current().id">{{ 'install.guide' | translate }}</a>
+        @if (current().dl) {
+          <a class="lk" href="https://github.com/fliks-app/fliks/releases/latest">{{ 'install.download' | translate }}</a>
+        }
+      </div>
+    </div>
+  </div>
+</section>

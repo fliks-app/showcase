@@ -1,0 +1,49 @@
+:host {
+  display: block;
+}
+.say {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 28px 64px;
+  padding-top: clamp(72px, 9vw, 120px);
+}
+.big {
+  flex: 1 1 560px;
+  font-size: clamp(24px, 2.9vw, 40px);
+  line-height: 1.2;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: #818998;
+}
+.big span {
+  color: var(--ink);
+}
+.aside {
+  flex: 0 1 250px;
+  margin-bottom: 6px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line2);
+}
+.more h2 {
+  margin-bottom: 24px;
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+.more ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(440px, 100%), 1fr));
+  column-gap: 64px;
+}
+.more li {
+  padding: 18px 0;
+  border-top: 1px solid var(--line);
+}
+.more strong {
+  display: block;
+  font-size: 18px;
+}
+.more .lk {
+  margin-top: 16px;
+}
