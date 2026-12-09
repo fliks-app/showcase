@@ -1,17 +1,29 @@
 <header class="wrap top">
-  <h1 class="display">{{ 'hero.line1' | translate }}<br />{{ 'hero.on' | translate }}@for (w of [word()]; track w) {<span class="kw hero-kw" [class.kw-in]="swapped()">{{ w }}</span>}.</h1>
+  <h1 class="display">
+    {{ 'hero.line1' | translate }}<br />{{ 'hero.on' | translate }}
+    @for (w of [word()]; track w) {
+      <span class="kw hero-kw" [class.kw-in]="swapped()">{{ w }}</span>
+    }
+    .
+  </h1>
 </header>
 
-<app-device-stage #stage [index]="dev()" [swapped]="swapped()" />
+<app-device-stage #stage [index]="dev()" />
 
 <div class="wrap hero-row">
   <div class="picks" role="group" [attr.aria-label]="'hero.pickLabel' | translate">
     @for (d of devices; track d.key; let i = $index) {
-      <button type="button" class="pick" [attr.aria-pressed]="i === dev()" (click)="choose(i)">{{ 'hero.devices.' + d.key + '.label' | translate }}</button>
+      <button type="button" class="pick" [attr.aria-pressed]="i === dev()" (click)="choose(i)">
+        {{ 'hero.devices.' + d.key + '.label' | translate }}
+      </button>
     }
   </div>
   <div class="acts">
-    <a [href]="installUrl" class="cta">{{ 'hero.install' | translate }}<svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" /></svg></a>
+    <a [href]="installUrl" class="cta"
+      >{{ 'hero.install' | translate
+      }}<svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M5 12h14m-6-6 6 6-6 6" /></svg
+    ></a>
     <a href="https://github.com/fliks-app/fliks" class="lk">{{ 'hero.github' | translate }}</a>
   </div>
 </div>

@@ -14,6 +14,7 @@ describe('Hero device picker', () => {
     vi.stubGlobal('matchMedia', () => ({ matches: true }));
     vi.stubGlobal('IntersectionObserver', StubObserver);
     vi.stubGlobal('ResizeObserver', StubObserver);
+    vi.spyOn(HTMLCanvasElement.prototype, 'getContext').mockReturnValue(null);
     TestBed.configureTestingModule({
       providers: [
         provideZonelessChangeDetection(),
@@ -25,7 +26,10 @@ describe('Hero device picker', () => {
     });
   });
 
-  afterEach(() => vi.unstubAllGlobals());
+  afterEach(() => {
+    vi.unstubAllGlobals();
+    vi.restoreAllMocks();
+  });
 
   it('starts on the TV and follows the picked device in the headline keyword', async () => {
     const fixture = TestBed.createComponent(Hero);

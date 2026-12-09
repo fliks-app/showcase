@@ -1,9 +1,20 @@
-<div class="dev" [class]="swapClass()" [class.has-kit]="!!device().kit">
+<canvas #amb class="amb" aria-hidden="true"></canvas>
+<div #dev class="dev" [class.has-kit]="!!device().kit">
   <div class="frame">
-    <div class="bar" aria-hidden="true"><i></i><span>{{ 'hero.bar' | translate }}</span></div>
+    <div class="bar" aria-hidden="true">
+      <i></i><span>{{ 'hero.bar' | translate }}</span>
+    </div>
     <div class="screen">
       @for (d of devices; track d.key; let i = $index) {
-        <img [src]="src(d)" [class.on]="i === index()" [alt]="i === index() && !d.kit ? ('hero.alt' | translate: { name: 'hero.devices.' + d.key + '.name' | translate }) : ''" />
+        <img
+          [src]="src(d)"
+          [class.on]="i === index()"
+          [alt]="
+            i === index() && !d.kit
+              ? ('hero.alt' | translate: { name: 'hero.devices.' + d.key + '.name' | translate })
+              : ''
+          "
+        />
       }
     </div>
   </div>
@@ -11,10 +22,24 @@
   <div class="base" aria-hidden="true"></div>
   @for (d of devices; track d.key; let i = $index) {
     @if (d.kit; as kit) {
-      <div class="kit" [class.on]="i === index()" [style.--kr]="kit[1] + ' / ' + kit[2]" [appFit]="kit[1]">
+      <div
+        class="kit"
+        [class.on]="i === index()"
+        [style.--kr]="kit[1] + ' / ' + kit[2]"
+        [appFit]="kit[1]"
+      >
         <div class="device" [class]="'device-' + kit[0]">
           <div class="device-frame">
-            <img class="device-screen" [src]="src(d)" [alt]="i === index() ? ('hero.alt' | translate: { name: 'hero.devices.' + d.key + '.name' | translate }) : ''" />
+            <img
+              class="device-screen"
+              [src]="src(d)"
+              [alt]="
+                i === index()
+                  ? ('hero.alt'
+                    | translate: { name: 'hero.devices.' + d.key + '.name' | translate })
+                  : ''
+              "
+            />
           </div>
           @for (p of kitParts; track p) {
             <div [class]="'device-' + p"></div>
@@ -24,3 +49,11 @@
     }
   }
 </div>
+@if (ghost(); as g) {
+  <div #ghost class="morph" aria-hidden="true">
+    <div #ghostBar class="bar morph-bar">
+      <i></i><span>{{ 'hero.bar' | translate }}</span>
+    </div>
+    <div #ghostScreen class="morph-s"><img [src]="g.src" alt="" /></div>
+  </div>
+}
