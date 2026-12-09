@@ -16,6 +16,9 @@
 }
 
 @layer base {
+  body {
+    line-height: 1.55;
+  }
   button {
     cursor: pointer;
   }

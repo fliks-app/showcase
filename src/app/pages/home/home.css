@@ -19,9 +19,6 @@
 .big span {
   color: var(--ink);
 }
-.big .kw {
-  color: transparent;
-}
 .aside {
   flex: 0 1 250px;
   margin-bottom: 6px;
