@@ -160,7 +160,7 @@
             "text": "Household members ask for titles; rules you set approve the ones you trust."
           },
           {
-            "title": "Cleanup with a countdown",
+            "title": "Automatic cleanup",
             "text": "Rules flag stale titles by age, play history or play count. They wait in a leaving-soon list, with reminders before anything is removed."
           },
           {
@@ -479,7 +479,7 @@
         "text": "HDR10, HLG and Dolby Vision are converted to SDR when the screen cannot show them: the picture is never washed out."
       },
       {
-        "title": "A cleanup with a countdown",
+        "title": "Automatic cleanup",
         "text": "Your rules flag forgotten titles. They wait in a \"leaving soon\" list, with reminders before anything is deleted."
       },
       {
