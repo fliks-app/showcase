@@ -27,10 +27,13 @@
     <div class="req-side rv" appReveal>
       <div class="ph2">
         <div class="ph2-s">
-          <video #vid muted [muted]="true" playsinline preload="auto" poster="img/home/iphone_req-poster.webp" [attr.aria-label]="'requests.videoLabel' | translate" (play)="tick()" (ended)="sync()">
-            <source src="img/home/iphone_req.mp4" type="video/mp4" />
-            <source src="img/home/iphone_req.webm" type="video/webm" />
-          </video>
+          <!-- keyed on the language: a <source> change needs a fresh <video> to load -->
+          @for (base of [videoBase()]; track base) {
+            <video #vid muted [muted]="true" playsinline preload="auto" [poster]="base + '-poster.webp'" [attr.aria-label]="'requests.videoLabel' | translate" (play)="tick()" (ended)="sync()">
+              <source [src]="base + '.mp4'" type="video/mp4" />
+              <source [src]="base + '.webm'" type="video/webm" />
+            </video>
+          }
           <div #ban class="ban" [class.on]="bannerOn()" aria-hidden="true">
             <img class="ban-ic" src="img/fliks-icon.svg" alt="" />
             <span class="ban-t"><span class="ban-r"><strong>{{ 'requests.banner.title' | translate }}</strong>{{ 'requests.banner.now' | translate }}</span><span>{{ 'requests.banner.text' | translate }}</span></span>
