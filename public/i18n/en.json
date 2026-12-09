@@ -487,7 +487,7 @@
         "text": "Fliks tells you whether the network, the device or the server is to blame, with a timeline of every interruption."
       },
       {
-        "title": "A library optimized in the background",
+        "title": "Background optimization",
         "text": "Fliks re-encodes or remuxes your files to a profile: they play without transcoding and take less space. The originals stay restorable."
       },
       {
