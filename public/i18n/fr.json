@@ -454,7 +454,7 @@
     "liveStep": "Étape {{n}} sur {{total}} : {{title}}",
     "liveBanner": "Notification : {{title}}. {{text}}",
     "noteBold": "Torrent manager est un plugin optionnel du catalogue :",
-    "note": "sans lui, Fliks ne télécharge rien. Il lui faut un agrégateur Torznab et votre client de téléchargement.",
+    "note": "sans lui, Fliks ne télécharge rien. Il lui faut un agrégateur Torznab (ex : Jackett ou Prowlarr) et votre client de téléchargement.",
     "videoLabel": "La page du film Caminandes: Llamigos sur iPhone : la demande est approuvée, Fliks cherche et télécharge le film avec sa barre de progression, puis il est importé et le bouton « Lire » apparaît.",
     "banner": {
       "title": "Disponible",
