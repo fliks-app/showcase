@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Fliks : accédez à vos bibliothèques sur tous vos appareils",
-    "description": "Fliks est un serveur multimédia libre et auto-hébergé pour vos films, séries, musiques, livres et BD."
+    "description": "Fliks est un serveur multimédia libre et auto-hébergé pour vos films, séries, musiques, livres et BD. Support natif sur mobile, ordinateur, TV et navigateur."
   },
   "common": {
     "skipToContent": "Aller au contenu principal",
