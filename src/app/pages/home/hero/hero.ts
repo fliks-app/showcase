@@ -1,4 +1,13 @@
-import { Component, ElementRef, afterNextRender, computed, inject, signal, viewChild, DestroyRef } from '@angular/core';
+import {
+  Component,
+  ElementRef,
+  afterNextRender,
+  computed,
+  inject,
+  signal,
+  viewChild,
+  DestroyRef,
+} from '@angular/core';
 import { TranslatePipe, TranslateService } from '@ngx-translate/core';
 import { prefersReducedMotion } from '../../../core/motion';
 import { DeviceStage } from './device-stage';

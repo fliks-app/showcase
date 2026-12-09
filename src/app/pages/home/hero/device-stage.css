@@ -19,25 +19,42 @@ img {
   position: relative;
   width: 100%;
   max-width: min(var(--w), calc(var(--maxh) / var(--ar)));
+  z-index: 1;
   animation: rise 1s 0.15s both;
 }
-.swap-a {
-  animation: swap-a 0.4s ease-out;
+.amb {
+  position: absolute;
+  top: -200px;
+  left: -200px;
+  z-index: -1;
+  width: calc(100% + 400px);
+  height: calc(100% + 400px);
+  pointer-events: none;
 }
-.swap-b {
-  animation: swap-b 0.4s ease-out;
+.morph {
+  position: absolute;
+  z-index: 2;
+  overflow: hidden;
+  border: 1px solid var(--line2);
+  pointer-events: none;
 }
-@keyframes swap-a {
-  from {
-    opacity: 0;
-    transform: scale(0.98);
-  }
+.morph-bar {
+  position: absolute;
+  inset: 0 0 auto;
+  height: 0;
 }
-@keyframes swap-b {
-  from {
-    opacity: 0;
-    transform: scale(0.98);
-  }
+.morph-s {
+  position: absolute;
+  overflow: hidden;
+  background: #000;
+}
+.morph-s img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
 }
 .frame {
   position: relative;
@@ -46,9 +63,6 @@ img {
   background: #050608;
   border: 1px solid var(--line2);
   border-radius: var(--r);
-  box-shadow:
-    0 0 100px 8px rgb(96 93 255 / 0.42),
-    0 40px 80px -30px #000;
 }
 .bar {
   display: flex;
@@ -116,8 +130,19 @@ img {
   object-fit: cover;
   object-position: top;
 }
-.kit .device-frame {
-  box-shadow: 0 0 calc(100px / var(--ks, 1)) calc(8px / var(--ks, 1)) rgb(96 93 255 / 0.42);
+.kit .device-iphone-14-pro,
+.kit .device-iphone-14-pro .device-frame {
+  height: 886px;
+}
+.kit .device-iphone-14-pro .device-screen {
+  height: 848px;
+}
+.kit .device-ipad-pro,
+.kit .device-ipad-pro .device-frame {
+  height: 729px;
+}
+.kit .device-ipad-pro .device-screen {
+  height: 675px;
 }
 .neck {
   margin: 0 auto;
