@@ -90,11 +90,11 @@ export class DeviceStage {
         () => !this.ghost() && this.current && this.place(this.measure()),
       );
       ro.observe(this.host);
-      destroyRef.onDestroy(() => ro.disconnect());
-    });
-    destroyRef.onDestroy(() => {
-      clearTimeout(this.timer);
-      cancelAnimationFrame(this.raf);
+      destroyRef.onDestroy(() => {
+        ro.disconnect();
+        clearTimeout(this.timer);
+        cancelAnimationFrame(this.raf);
+      });
     });
   }
 
