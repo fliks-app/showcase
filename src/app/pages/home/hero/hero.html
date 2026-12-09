@@ -1,11 +1,5 @@
 <header class="wrap top">
-  <h1 class="display">
-    {{ 'hero.line1' | translate }}<br />{{ 'hero.on' | translate }}
-    @for (w of [word()]; track w) {
-      <span class="kw hero-kw" [class.kw-in]="swapped()">{{ w }}</span>
-    }
-    .
-  </h1>
+  <h1 class="display">{{ 'hero.line1' | translate }}<br />{{ 'hero.on' | translate }}@for (w of [word()]; track w) {<span class="kw hero-kw" [class.kw-in]="swapped()">{{ w }}</span>}</h1>
 </header>
 
 <app-device-stage #stage [index]="dev()" />

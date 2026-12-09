@@ -18,7 +18,6 @@ export class SettingsScene {
   protected readonly title: TitleKey[] = [
     { key: 'settings.titleA' },
     { key: 'settings.titleKw', cls: 'kw' },
-    { text: '.' },
   ];
   protected readonly on = signal<Record<SettingKey, boolean>>({ spoil: false, subs: true, remote: true, hw: false });
   protected readonly last = signal<SettingKey>('subs');
