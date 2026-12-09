@@ -402,7 +402,7 @@
       },
       "subs": {
         "title": "Subtitles downloaded automatically",
-        "hint": "Searched and picked to match your file.",
+        "hint": "Picked and downloaded the way you want.",
         "text": "A video with no subtitles? Fliks searches the usual sites and picks the ones that match your file."
       },
       "remote": {
