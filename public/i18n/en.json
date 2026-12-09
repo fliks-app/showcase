@@ -467,8 +467,8 @@
     "link": "Read the feature guides",
     "items": [
       {
-        "title": "Live TV you can pause",
-        "text": "Add your IPTV playlist: a program guide next to your library, with pause and rewind on live channels."
+        "title": "Push notifications",
+        "text": "Get push notifications on your phones and tablets through the Fliks relay."
       },
       {
         "title": "AI-translated subtitles",
@@ -498,7 +498,8 @@
         "title": "Plugins",
         "text": "Import community plugins to extend what Fliks can do."
       }
-    ]
+    ],
+    "learnMore": "Learn more"
   },
   "install": {
     "titleA": "Ready in ",

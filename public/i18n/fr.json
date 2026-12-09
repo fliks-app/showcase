@@ -467,8 +467,8 @@
     "link": "Lire les guides des fonctionnalités",
     "items": [
       {
-        "title": "Une TV en direct que vous pouvez mettre en pause",
-        "text": "Ajoutez votre playlist IPTV : un guide des programmes à côté de votre bibliothèque, avec pause et retour arrière en direct."
+        "title": "Notifications push",
+        "text": "Recevez des notifications push sur vos appareils mobiles, grâce au relais Fliks."
       },
       {
         "title": "Sous-titres traduits par l’IA",
@@ -498,7 +498,8 @@
         "title": "Plugins",
         "text": "Importez des plugins de la communauté pour étendre les fonctionnalités de Fliks."
       }
-    ]
+    ],
+    "learnMore": "Plus d'informations"
   },
   "install": {
     "titleA": "Prêt en ",

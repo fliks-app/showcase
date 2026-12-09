@@ -51,5 +51,9 @@ export class Home {
     });
   }
 
-  protected readonly more = Array.from({ length: 8 }, (_, i) => i);
+  /** Extras list; `doc` adds a "learn more" link after the text. */
+  protected readonly more: { i: number; doc?: string }[] = [
+    { i: 0, doc: 'https://docs.fliks.media/administration/push-notifications' },
+    ...Array.from({ length: 7 }, (_, k) => ({ i: k + 1 })),
+  ];
 }
