@@ -1,7 +1,7 @@
 import { Component } from '@angular/core';
 import { TranslatePipe } from '@ngx-translate/core';
 import { setPageTitle } from '../../core/page-title';
-import { setSeo } from '../../core/seo';
+import { OG_IMAGE, setSeo } from '../../core/seo';
 
 import { Reveal } from '../../shared/reveal/reveal';
 import { Hero } from './hero/hero';
@@ -44,7 +44,7 @@ export class Home {
         offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
         license: 'https://www.gnu.org/licenses/agpl-3.0.html',
         url: 'https://fliks.media/',
-        image: 'https://fliks.media/img/share-card.jpg',
+        image: OG_IMAGE.url,
         codeRepository: 'https://github.com/fliks-app/fliks',
         sameAs: ['https://github.com/fliks-app/fliks'],
       },
