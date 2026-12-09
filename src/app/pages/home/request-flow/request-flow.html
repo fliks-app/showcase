@@ -30,7 +30,7 @@
       <p class="muted note"><strong>{{ 'requests.noteBold' | translate }}</strong> {{ 'requests.note' | translate }}</p>
     </div>
     <div class="req-side rv" appReveal>
-      <div class="ph2">
+      <div #phone class="ph2">
         <div class="ph2-s">
           <!-- keyed on the language: a <source> change needs a fresh <video> to load -->
           @for (base of [videoBase()]; track base) {

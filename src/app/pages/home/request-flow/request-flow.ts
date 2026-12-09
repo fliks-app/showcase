@@ -16,6 +16,7 @@ export class RequestFlow {
   private readonly translate = inject(TranslateService);
   private readonly video = viewChild.required<ElementRef<HTMLVideoElement>>('vid');
   private readonly banner = viewChild.required<ElementRef<HTMLElement>>('ban');
+  private readonly phone = viewChild.required<ElementRef<HTMLElement>>('phone');
   private stillIndex = 0;
 
   constructor() {
@@ -28,7 +29,8 @@ export class RequestFlow {
         io.disconnect();
         this.play();
       }, { threshold: 0.5 });
-      io.observe(this.video().nativeElement);
+      // the phone, not the <video>: a language switch replaces the video element
+      io.observe(this.phone().nativeElement);
       destroyRef.onDestroy(() => io.disconnect());
     });
   }
