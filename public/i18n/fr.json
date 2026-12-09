@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Fliks : votre bibliothèque sur tous vos appareils",
-    "description": "Fliks est un serveur multimédia et de streaming auto-hébergé pour votre propre collection vidéo. Gratuit, open source, AGPL-3.0."
+    "title": "Fliks : accédez à vos bibliothèques sur tous vos appareils",
+    "description": "Fliks est un serveur multimédia libre et auto-hébergé pour vos films, séries, musiques, livres et BD, sur tous les écrans de la maison."
   },
   "common": {
     "skipToContent": "Aller au contenu principal",
