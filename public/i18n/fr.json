@@ -292,7 +292,7 @@
         },
         "samsung": {
           "name": "TV Samsung",
-          "min": "Tizen 6.5 ou plus récent, installation manuelle"
+          "min": "Tizen 6.0 ou plus récent, installation manuelle"
         },
         "web": {
           "name": "Navigateur web",

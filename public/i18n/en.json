@@ -292,7 +292,7 @@
         },
         "samsung": {
           "name": "Samsung TV",
-          "min": "Tizen 6.5 or later, sideloaded"
+          "min": "Tizen 6.0 or later, sideloaded"
         },
         "web": {
           "name": "Web browser",
