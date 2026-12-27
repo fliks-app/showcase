@@ -288,7 +288,7 @@
         },
         "lg": {
           "name": "LG TV",
-          "min": "webOS 7 or later"
+          "min": "webOS 6 or later"
         },
         "samsung": {
           "name": "Samsung TV",
