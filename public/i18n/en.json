@@ -288,11 +288,11 @@
         },
         "lg": {
           "name": "LG TV",
-          "min": "webOS 7 or later"
+          "min": "webOS 6 or later"
         },
         "samsung": {
           "name": "Samsung TV",
-          "min": "Tizen 6.5 or later, sideloaded"
+          "min": "Tizen 6.0 or later, sideloaded"
         },
         "web": {
           "name": "Web browser",
