@@ -121,40 +121,13 @@ img {
   top: 0;
   width: 78%;
 }
-.tv-f,
 .ph {
   background: #050608;
   border: 1px solid var(--line2);
+}
+.tv-f,
+.ph {
   transition: box-shadow 0.45s;
-}
-.tv-f {
-  position: relative;
-  padding: 1%;
-  border-radius: 10px;
-}
-.tv-s {
-  position: relative;
-  overflow: hidden;
-  border-radius: 5px;
-}
-.tv-s img {
-  display: block;
-  width: 100%;
-  aspect-ratio: 16/9;
-  object-fit: cover;
-}
-.tv-n {
-  margin: 0 auto;
-  width: 12%;
-  height: 12px;
-  background: #1b1f26;
-}
-.tv-b {
-  margin: 0 auto;
-  width: 34%;
-  height: 5px;
-  border-radius: 3px;
-  background: #363d49;
 }
 .sub-l {
   left: 8%;
