@@ -25,4 +25,34 @@
   </div>
 </section>
 
+<section id="fliksos" class="wrap sec">
+  <div class="rv" appReveal>
+    <h2 class="display display-2" [appSplitTitle]="osTitle"></h2>
+    <p class="lede os-sub">{{ 'os.sub' | translate }}</p>
+  </div>
+  <div class="cols os">
+    <div class="os-tv rv" appReveal>
+      <div class="tv-f">
+        <div class="tv-s"><img [src]="osShot()" [alt]="'os.alt' | translate" width="1600" height="900" loading="lazy" /></div>
+      </div>
+      <div class="tv-n"></div>
+      <div class="tv-b"></div>
+    </div>
+    <div class="os-info rv" appReveal>
+      <ul>
+        @for (i of osFacts; track i) {
+          <li>
+            <strong>{{ 'os.items.' + i + '.title' | translate }}</strong>
+            <span class="muted">{{ 'os.items.' + i + '.text' | translate }}</span>
+          </li>
+        }
+      </ul>
+      <div class="acts">
+        <a [href]="osSite()" class="btn-light">{{ 'os.link' | translate }}</a>
+        <span class="muted">{{ 'os.soon' | translate }}</span>
+      </div>
+    </div>
+  </div>
+</section>
+
 <app-install-terminal />

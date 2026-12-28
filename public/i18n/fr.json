@@ -502,6 +502,32 @@
     "learnMore": "Plus d'informations",
     "apps": "Découvrir les applications"
   },
+  "os": {
+    "titleA": "Découvrez ",
+    "titleKw": "fliksOS",
+    "sub": "Le système TV de Fliks, gratuit et open source.",
+    "alt": "L’accueil de fliksOS sur une TV : Sprite Fright à reprendre, puis les films en cours",
+    "items": [
+      {
+        "title": "Raspberry Pi et PC",
+        "text": "Raspberry Pi 3, 4 et 5, PC Intel et AMD."
+      },
+      {
+        "title": "Les apps de votre TV",
+        "text": "Netflix, YouTube ou les chaînes TV s’ouvrent depuis Fliks, sur les TV LG et Samsung compatibles."
+      },
+      {
+        "title": "Télécommande",
+        "text": "Celle de votre TV sur Raspberry Pi, ou une Bluetooth."
+      },
+      {
+        "title": "Serveur intégré",
+        "text": "Branchez un disque USB ou un NAS."
+      }
+    ],
+    "link": "Voir fliksOS",
+    "soon": "Bientôt disponible"
+  },
   "install": {
     "titleA": "Prêt en ",
     "titleKw": "deux minutes",

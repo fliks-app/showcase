@@ -1,9 +1,10 @@
-import { Component } from '@angular/core';
-import { TranslatePipe } from '@ngx-translate/core';
+import { Component, computed, inject } from '@angular/core';
+import { TranslatePipe, TranslateService } from '@ngx-translate/core';
 import { setPageTitle } from '../../core/page-title';
 import { OG_IMAGE, setSeo } from '../../core/seo';
 
 import { Reveal } from '../../shared/reveal/reveal';
+import { SplitTitle, TitleKey } from '../../shared/split-title/split-title';
 import { Hero } from './hero/hero';
 import { InstallTerminal } from './install-terminal/install-terminal';
 import { RequestFlow } from './request-flow/request-flow';
@@ -24,11 +25,13 @@ const OPERATING_SYSTEMS = [
 
 @Component({
   selector: 'app-home',
-  imports: [TranslatePipe, Reveal, Hero, SettingsScene, RequestFlow, InstallTerminal],
+  imports: [TranslatePipe, Reveal, SplitTitle, Hero, SettingsScene, RequestFlow, InstallTerminal],
   templateUrl: './home.html',
   styleUrl: './home.css',
 })
 export class Home {
+  private readonly translate = inject(TranslateService);
+
   constructor() {
     setPageTitle('meta.title');
     setSeo({
@@ -56,4 +59,9 @@ export class Home {
     { i: 0, doc: 'https://docs.fliks.media/administration/push-notifications' },
     ...Array.from({ length: 7 }, (_, k) => ({ i: k + 1 })),
   ];
+
+  protected readonly osTitle: TitleKey[] = [{ key: 'os.titleA' }, { key: 'os.titleKw', cls: 'kw' }];
+  protected readonly osFacts = [0, 1, 2, 3];
+  protected readonly osShot = computed(() => `img/home/${this.translate.currentLang()}/fliksos_home.webp`);
+  protected readonly osSite = computed(() => `https://os.fliks.media/${this.translate.currentLang() === 'fr' ? 'fr/' : ''}`);
 }

@@ -502,6 +502,32 @@
     "learnMore": "Learn more",
     "apps": "Discover the apps"
   },
+  "os": {
+    "titleA": "Discover ",
+    "titleKw": "fliksOS",
+    "sub": "The Fliks TV system, free and open source.",
+    "alt": "The fliksOS home page on a TV: Sprite Fright to resume, then the films in progress",
+    "items": [
+      {
+        "title": "Raspberry Pi and PC",
+        "text": "Raspberry Pi 3, 4 and 5, Intel and AMD PCs."
+      },
+      {
+        "title": "Your TV’s apps",
+        "text": "Netflix, YouTube or live TV open from Fliks, on compatible LG and Samsung TVs."
+      },
+      {
+        "title": "Remote",
+        "text": "Your TV’s own on a Raspberry Pi, or a Bluetooth one."
+      },
+      {
+        "title": "Built-in server",
+        "text": "Plug in a USB disk or a NAS."
+      }
+    ],
+    "link": "See fliksOS",
+    "soon": "Coming soon"
+  },
   "install": {
     "titleA": "Ready in ",
     "titleKw": "two minutes",

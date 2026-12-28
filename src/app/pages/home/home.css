@@ -59,3 +59,27 @@
   gap: 12px 28px;
   margin-top: 28px;
 }
+.os-sub {
+  margin-top: 14px;
+}
+.os {
+  align-items: center;
+}
+.os-tv {
+  flex: 1.6 1 460px;
+  min-width: 0;
+}
+.os-info {
+  flex: 1 1 300px;
+}
+.os-info li {
+  padding: 14px 0;
+  border-top: 1px solid var(--line);
+}
+.os-info strong {
+  display: block;
+  font-size: 18px;
+}
+.os-info .acts {
+  margin-top: 14px;
+}
