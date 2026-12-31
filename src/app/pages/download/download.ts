@@ -71,7 +71,10 @@ export class Download {
     },
     {
       id: 'windows',
-      links: [file('.exe', 'Fliks-Server-{v}-Setup.exe')],
+      links: [
+        file('.exe', 'Fliks-Server-{v}-Setup.exe'),
+        file('.exe (ARM64)', 'Fliks-Server-{v}-arm64-Setup.exe'),
+      ],
       doc: `${DOCS}/install/windows`,
     },
     {
@@ -91,7 +94,10 @@ export class Download {
         {
           id: 'windows',
           doc: `${DOCS}/clients/desktop`,
-          links: [file('.exe', 'Fliks-Client-{v}-Setup.exe')],
+          links: [
+            file('.exe', 'Fliks-Client-{v}-Setup.exe'),
+            file('.exe (ARM64)', 'Fliks-Client-{v}-arm64-Setup.exe'),
+          ],
         },
         {
           id: 'macos',

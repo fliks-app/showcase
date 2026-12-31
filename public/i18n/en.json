@@ -213,7 +213,7 @@
         "windows": {
           "label": "Windows",
           "text": "A tray app that bundles PostgreSQL, FFmpeg and the server: nothing else to install, no administrator prompt.",
-          "meta": "Windows 10 or 11, x64 · Intel QSV, AMD AMF, NVIDIA NVENC, auto-detected"
+          "meta": "Windows 10 or 11, x64 or ARM64 · Intel QSV, AMD AMF, NVIDIA NVENC, Media Foundation on ARM, auto-detected"
         },
         "macos": {
           "label": "macOS",
@@ -260,7 +260,7 @@
       "platforms": {
         "windows": {
           "name": "Windows",
-          "min": "Windows 10 or later, x64"
+          "min": "Windows 10 or later, x64 or ARM64"
         },
         "macos": {
           "name": "macOS",
@@ -317,7 +317,8 @@
       "vaapi": "VAAPI",
       "nvenc": "NVIDIA NVENC",
       "amf": "AMD AMF",
-      "vt": "VideoToolbox"
+      "vt": "VideoToolbox",
+      "mf": "Media Foundation"
     },
     "encodersRows": [
       {
@@ -327,7 +328,8 @@
         "vaapi": "✓",
         "nvenc": "✓",
         "amf": "✓",
-        "vt": "✓"
+        "vt": "✓",
+        "mf": "✓"
       },
       {
         "codec": "HEVC",
@@ -336,7 +338,8 @@
         "vaapi": "✓",
         "nvenc": "✓",
         "amf": "✓",
-        "vt": "✓"
+        "vt": "✓",
+        "mf": "✓"
       },
       {
         "codec": "AV1",
@@ -345,10 +348,11 @@
         "vaapi": "✓",
         "nvenc": "✓",
         "amf": "✓",
-        "vt": "-"
+        "vt": "-",
+        "mf": "-"
       }
     ],
-    "encodersNote": "HDR10, HLG and Dolby Vision are tone-mapped to SDR when the receiving device cannot render them."
+    "encodersNote": "On a screen without HDR, HDR10, HLG and Dolby Vision are tone-mapped to SDR. On an HDR screen without Dolby Vision, a Dolby Vision file plays in HDR10 or HLG when the file or the server allows it, in SDR otherwise."
   },
   "credits": {
     "metaTitle": "Data sources: Fliks",
@@ -549,7 +553,7 @@
         "label": "Windows",
         "title": "Windows, in the notification area",
         "text": "A notification-area app that bundles PostgreSQL, FFmpeg and the server: nothing else to install, no administrator prompt.",
-        "meta": "Windows 10 or 11, x64 · Intel QSV, AMD AMF, NVIDIA NVENC, detected automatically",
+        "meta": "Windows 10 or 11, x64 or ARM64 · Intel QSV, AMD AMF, NVIDIA NVENC, Media Foundation on ARM, detected automatically",
         "n1": "no command to type",
         "n2": "download Fliks-Server-<version>-Setup.exe and run it",
         "n3": "Fliks waits for you in the notification area"
