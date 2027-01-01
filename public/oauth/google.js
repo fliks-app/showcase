@@ -6,7 +6,7 @@
       title: 'Connect Gmail',
       check: 'Only continue if this is the address of your Fliks server:',
       go: 'Continue',
-      paste: 'Paste this code into Fliks. Give it to nobody else.',
+      paste: 'Only paste this code into your own Fliks server, at:',
       copy: 'Copy',
       copied: 'Copied',
       stopped: 'Gmail is not connected',
@@ -16,7 +16,7 @@
       title: 'Connecter Gmail',
       check: "Continuez seulement si c'est l'adresse de votre serveur Fliks :",
       go: 'Continuer',
-      paste: 'Collez ce code dans Fliks. Ne le donnez à personne.',
+      paste: 'Collez ce code seulement dans votre serveur Fliks, à cette adresse :',
       copy: 'Copier',
       copied: 'Copié',
       stopped: "Gmail n'est pas connecté",
@@ -57,9 +57,9 @@
   }
 
   show('title', t.title);
+  show('server', origin);
   if (window.opener) {
     show('text', t.check);
-    show('server', origin);
     show('action', t.go);
     el('action').onclick = () => {
       window.opener.postMessage({ state, code }, origin);
