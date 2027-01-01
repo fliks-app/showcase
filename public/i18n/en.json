@@ -184,7 +184,8 @@
     "releases": "Release notes",
     "license": "License",
     "thirdParty": "Third-party notices",
-    "credits": "Data sources"
+    "credits": "Data sources",
+    "privacy": "Privacy policy"
   },
   "footer": {
     "rights": "Fliks is free and open source software, licensed AGPL-3.0-or-later.",
@@ -353,6 +354,10 @@
       }
     ],
     "encodersNote": "On a screen without HDR, HDR10, HLG and Dolby Vision are tone-mapped to SDR. On an HDR screen without Dolby Vision, a Dolby Vision file plays in HDR10 or HLG when the file or the server allows it, in SDR otherwise."
+  },
+  "privacy": {
+    "metaTitle": "Privacy policy: Fliks",
+    "metaDescription": "What data Fliks handles, where it is kept, and what it does with a connected Gmail account."
   },
   "credits": {
     "metaTitle": "Data sources: Fliks",

@@ -184,7 +184,8 @@
     "releases": "Notes de version",
     "license": "Licence",
     "thirdParty": "Composants tiers",
-    "credits": "Sources de données"
+    "credits": "Sources de données",
+    "privacy": "Règles de confidentialité"
   },
   "footer": {
     "rights": "Fliks est un logiciel libre et open source, sous licence AGPL-3.0-or-later.",
@@ -353,6 +354,10 @@
       }
     ],
     "encodersNote": "Sur un écran sans HDR, les contenus HDR10, HLG et Dolby Vision sont convertis en SDR. Sur un écran HDR sans Dolby Vision, un fichier Dolby Vision est lu en HDR10 ou HLG si le fichier ou le serveur le permet, sinon en SDR."
+  },
+  "privacy": {
+    "metaTitle": "Règles de confidentialité : Fliks",
+    "metaDescription": "Les données que Fliks traite, où elles sont gardées, et ce qu’il fait d’un compte Gmail connecté."
   },
   "credits": {
     "metaTitle": "Sources de données : Fliks",
