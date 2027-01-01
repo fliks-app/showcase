@@ -17,5 +17,9 @@ export const routes: Routes = [
     path: 'credits',
     loadComponent: () => import('./pages/credits/credits').then((m) => m.Credits),
   },
+  {
+    path: 'privacy',
+    loadComponent: () => import('./pages/privacy/privacy').then((m) => m.Privacy),
+  },
 ];
 

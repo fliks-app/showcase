@@ -3,9 +3,9 @@
   "version": "0.0.0",
   "scripts": {
     "ng": "ng",
-    "prestart": "node scripts/latest-release.mjs",
+    "prestart": "node scripts/latest-release.mjs && node scripts/privacy-policy.mjs",
     "start": "ng serve",
-    "prebuild": "node scripts/latest-release.mjs",
+    "prebuild": "node scripts/latest-release.mjs && node scripts/privacy-policy.mjs",
     "build": "ng build",
     "watch": "ng build --watch --configuration development",
     "test": "ng test"
